@@ -83,7 +83,7 @@ Our findings revealed:
    Even for a fixed algorithm found with IIA, it can be causally aligned with multiple incompatible subsets of neurons.
 
 <figure style="text-align: center;">
-    <img src="assets/xor_illustration.jpg" alt="An illustration of multiple valid explanations found in a XOR model." style="max-width: 80%;">
+    <div class="wide"><img src="assets/xor_illustration.jpg" alt="An illustration of multiple valid explanations found in a XOR model." style="max-width: 80%;"></div>
     <figcaption>Both approaches find multiple valid and incompatible explanations in a single XOR model.</figcaption>
 </figure>
 

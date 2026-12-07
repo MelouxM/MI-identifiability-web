@@ -8,45 +8,44 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div id="progress" aria-hidden="true"></div>
     <header>
         <div class="container">
-            <h1>Everything, Everywhere, All at Once: Is Mechanistic Interpretability Identifiable?</h1>
+            <p class="pill">ICLR 2025</p>
+            <h1><span>Everything, Everywhere, All at Once:</span> <span>Is Mechanistic Interpretability Identifiable?</span></h1>
             <p class="subtitle">
                  Maxime Méloux<sup>1</sup>, Silviu Maniu<sup>1</sup>, François Portet<sup>1</sup>, Maxime Peyrard<sup>1</sup>
                  <br/>
             </p>
-            <span style="font-size: 0.8em;">
+            <div class="affiliations">
                 <sup>1</sup> Université Grenoble Alpes, CNRS, Grenoble INP, LIG, 38000 Grenoble, France
-            </span>
-            <div class="row justify-content-center text-center">
-                <p>
-                    <a href="https://iclr.cc/virtual/2025/poster/30956" class="d-inline-block p-3 align-top" target="_blank">
-                        <img height="100" src="assets/article-thumb.png" style="border:1px solid;" alt="Article thumbnail"><br>
-                        Article and poster
-                    </a>
-                    <a href="https://arxiv.org/abs/2502.20914" class="d-inline-block p-3 align-top" target="_blank">
-                        <img height="100" src="assets/arxiv-thumb.jpg" style="border:1px solid;" alt="ArXiv Preprint thumbnail"><br>
-                        ArXiv<br>Pre-print
-                    </a>
-                    <a href="https://github.com/MelouxM/MI-identifiability" class="d-inline-block p-3 align-top" target="_blank">
-                        <img height="100" src="assets/github-thumb.png" style="border:1px solid;" alt="GitHub Repo thumbnail"><br>
-                        GitHub<br>Repo
-                    </a>
-                    <a href="https://colab.research.google.com/github/melouxm/MI-identifiability/blob/main/demo_xor.ipynb" class="d-inline-block p-3 align-bottom" target="_blank">
-                        <img height="78" src="assets/colab-thumb-xor.png" style="border:1px solid;" alt="Demo Notebook XOR thumbnail"><br>
-                        Demo Notebook:<br>XOR
-                    </a>
-                    <a href="https://colab.research.google.com/github/melouxm/MI-identifiability/blob/main/demo_mnist.ipynb" class="d-inline-block p-3 align-bottom" target="_blank">
-                        <img height="78" src="assets/colab-thumb-mnist.png" style="border:1px solid;" alt="Demo Notebook MNIST thumbnail"><br>
-                        Demo Notebook:<br>MNIST
-                    </a>
-                </p>
             </div>
-
-
+            <div class="row">
+                <a href="https://iclr.cc/virtual/2025/poster/30956" target="_blank">
+                    <img src="assets/article-thumb.png" alt="Article thumbnail">
+                    Article and poster
+                </a>
+                <a href="https://arxiv.org/abs/2502.20914" target="_blank">
+                    <img src="assets/arxiv-thumb.jpg" alt="ArXiv Preprint thumbnail">
+                    ArXiv<br>Pre-print
+                </a>
+                <a href="https://github.com/MelouxM/MI-identifiability" target="_blank">
+                    <img src="assets/github-thumb.png" alt="GitHub Repo thumbnail">
+                    GitHub<br>Repo
+                </a>
+                <a href="https://colab.research.google.com/github/melouxm/MI-identifiability/blob/main/demo_xor.ipynb" target="_blank">
+                    <img src="assets/colab-thumb-xor.png" alt="Demo Notebook XOR thumbnail">
+                    Demo Notebook:<br>XOR
+                </a>
+                <a href="https://colab.research.google.com/github/melouxm/MI-identifiability/blob/main/demo_mnist.ipynb" target="_blank">
+                    <img src="assets/colab-thumb-mnist.png" alt="Demo Notebook MNIST thumbnail">
+                    Demo Notebook:<br>MNIST
+                </a>
+            </div>
         </div>
     </header>
     <main>
+        <nav id="toc" aria-label="Table of contents"></nav>
         <div class="container">
             <section id="blog-content">
                 <!-- Blog content dynamically loaded from blog.md -->
@@ -59,15 +58,7 @@
         </div>
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/showdown/2.1.0/showdown.min.js"></script>
-    <script>
-        // Load and convert blog markdown
-        fetch("blog/blog.md")
-            .then(response => response.text())
-            .then(markdown => {
-                const converter = new showdown.Converter();
-                document.getElementById("blog-content").innerHTML = converter.makeHtml(markdown);
-            });
-    </script>
+    <script src="js/page.js"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-8XW9MH7Z5H"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
